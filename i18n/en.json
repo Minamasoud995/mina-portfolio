@@ -1,0 +1,166 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "services": "Services",
+    "education": "Education",
+    "achievements": "Achievements",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Mina Masoud",
+    "title": "AI & Machine Learning Specialist",
+    "subtitle": "Building intelligent solutions with data science, machine learning, and computational problem-solving.",
+    "cta": "Get in Touch",
+    "download_cv": "Download CV"
+  },
+  "about": {
+    "heading": "About Me",
+    "description": "I am a passionate AI & Machine Learning specialist with a strong foundation in scientific computing. Currently pursuing my Bachelor's degree at Benha National University, I focus on advanced programming, data analysis, and computational problem-solving techniques. I thrive on turning complex data into actionable insights and building intelligent systems that make a real impact.",
+    "stats": {
+      "projects": "Projects Completed",
+      "accuracy": "Model Accuracy Improvement",
+      "data": "Data Rows Processed"
+    }
+  },
+  "skills": {
+    "heading": "Skills & Technologies",
+    "subtitle": "The tools and technologies I use to bring ideas to life.",
+    "categories": {
+      "programming": "Programming Languages",
+      "libraries": "Libraries & Tools",
+      "databases": "Databases",
+      "soft": "Soft Skills"
+    },
+    "items": {
+      "python": "Python",
+      "cpp": "C++",
+      "java": "Java",
+      "pandas": "Pandas",
+      "numpy": "NumPy",
+      "sklearn": "Scikit-learn",
+      "matplotlib": "Matplotlib",
+      "seaborn": "Seaborn",
+      "git": "Git",
+      "github": "GitHub",
+      "sql": "SQL",
+      "problem_solving": "Problem Solving",
+      "continuous_learning": "Continuous Learning",
+      "teamwork": "Teamwork",
+      "communication": "Communication"
+    }
+  },
+  "experience": {
+    "heading": "Experience",
+    "subtitle": "My professional journey and contributions.",
+    "items": [
+      {
+        "role": "AI & Machine Learning Trainee",
+        "company": "Digital Egypt Pioneers Initiative (DEPI)",
+        "period": "Jul 2025 — Present",
+        "location": "Cairo, Egypt",
+        "achievements": [
+          "Improved classification model accuracy by 8% using Pandas and Scikit-learn",
+          "Applied cross-validation techniques to ensure robust performance on new data",
+          "Processed and analyzed large datasets (>10,000 rows)",
+          "Collaborated on designing and testing ML pipelines to improve predictive performance"
+        ]
+      }
+    ]
+  },
+  "services": {
+    "heading": "Services",
+    "subtitle": "What I can do for you.",
+    "items": [
+      {
+        "title": "Machine Learning Solutions",
+        "description": "Building and optimizing predictive models with high accuracy using industry-standard frameworks and best practices."
+      },
+      {
+        "title": "Data Analysis & Visualization",
+        "description": "Transforming raw data into meaningful insights through comprehensive analysis and compelling visual reports."
+      },
+      {
+        "title": "AI Application Development",
+        "description": "Designing and developing intelligent applications powered by AI algorithms for real-world use cases."
+      },
+      {
+        "title": "Software Development",
+        "description": "Creating robust, efficient software solutions using Python, C++, Java, and modern development tools."
+      }
+    ]
+  },
+  "education": {
+    "heading": "Education",
+    "subtitle": "My academic background.",
+    "items": [
+      {
+        "degree": "Bachelor's Degree in Scientific Computing",
+        "institution": "Benha National University",
+        "period": "Present",
+        "focus": "Focus: Advanced programming, data analysis, computational problem-solving techniques"
+      }
+    ]
+  },
+  "achievements": {
+    "heading": "Projects & Achievements",
+    "subtitle": "Key projects that showcase my capabilities.",
+    "items": [
+      {
+        "title": "ML Predictive Model",
+        "tech": "Python, Scikit-learn, Pandas, NumPy",
+        "description": "Improved accuracy by 8%, utilized cross-validation and feature engineering for robust predictions."
+      },
+      {
+        "title": "Data Analysis & Visualization",
+        "tech": "Python, Pandas, Matplotlib, Seaborn",
+        "description": "Analyzed large datasets (5000+ records) and delivered actionable insights for business reporting."
+      },
+      {
+        "title": "Connect 4 Game with AI",
+        "tech": "Python, Minimax Algorithm",
+        "description": "Developed a complete game with an intelligent AI opponent using the Minimax algorithm."
+      },
+      {
+        "title": "Cinema Ticket Booking App",
+        "tech": "Python, Tkinter/GUI, SQL",
+        "description": "Built a ticket booking application improving efficiency for 100+ concurrent users."
+      }
+    ]
+  },
+  "testimonials": {
+    "heading": "Testimonials",
+    "subtitle": "What people say about working with me.",
+    "items": [
+      {
+        "quote": "Mina's attention to detail and ability to optimize ML models is remarkable. He consistently delivers high-quality work.",
+        "author": "DEPI Training Supervisor",
+        "role": "Senior ML Engineer"
+      },
+      {
+        "quote": "A dedicated learner with exceptional problem-solving skills. Mina brings energy and innovation to every project.",
+        "author": "University Professor",
+        "role": "Benha National University"
+      },
+      {
+        "quote": "His data analysis work helped us uncover insights we never expected. Truly a talented data specialist.",
+        "author": "Project Collaborator",
+        "role": "Data Science Team"
+      }
+    ]
+  },
+  "footer": {
+    "cta_heading": "Let's Work Together",
+    "cta_description": "I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.",
+    "cta_button": "Get in Touch",
+    "copyright": "2025 Mina Masoud. All rights reserved.",
+    "built_with": "Built with passion and code."
+  },
+  "contact": {
+    "email": "minamasoud995@gmail.com",
+    "phone": "01224789951"
+  }
+}
